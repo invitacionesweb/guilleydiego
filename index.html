@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SIN DATO NUEVO: nombres de los novios -->
+    <title>EMA Y CARO</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.6.0/font/bootstrap-icons.css" integrity="sha384-7ynz3n3tAGNUYFZD3cWe5PDcE36xj85vyFkawcF6tIwxvIecqKvfwLiaFdizhPpN" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/mediaelement/4.2.16/mediaelementplayer.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11" defer></script>
+</head>
+<body>
+
+    <div class="background"></div>
+
+    <div class="audiodiv">
+        <audio id="myAudio" preload="auto">
+            <!-- SIN DATO NUEVO: canción (sigue Ordinary - Alex Warren) -->
+            <source src="./PARASIEMPRE.mp3" type="audio/mpeg">
+        </audio>
+        <div id="playPauseBtn" class="play">
+            <img src="./img/notamusical.png" alt="Icono de música">
+        </div>
+    </div>
+    <br>
+    <br>
+ <p data-aos="fade-up" class="titulocontador">Nuestra historia</p>
+    <p class="frase">Después de tantas aventuras, risas, aprendizajes y momentos compartidos, ¡llegó el
+día que tanto esperamos! Queremos celebrar nuestra historia, nuestro amor y todo lo
+que viene, rodeados de las personas que hacen nuestra vida más linda. Y como toda
+buena historia merece una gran celebración... ¡prepárense para brindar, bailar y hacer
+recuerdos que nos van a acompañar para siempre!</p>
+    <!-- Fecha del evento: sábado 27/03/2027 15:00 hs, hora de Miami (se configura en countdwon.js) -->
+    <p data-aos="fade-up" class="titulocontador">¿Cuánto falta?</p>
+    <div class="contador">
+        <div class="bloque">
+            <div data-aos="fade-up" id="dias" class="numero"></div>
+            <div data-aos="fade-up" class="etiqueta">Días</div>
+        </div>
+        <div class="bloque">
+            <div data-aos="fade-up" id="horas" class="numero"></div>
+            <div data-aos="fade-up" class="etiqueta">horas</div>
+        </div>
+        <div class="bloque">
+            <div data-aos="fade-up" id="minutos" class="numero"></div>
+            <div data-aos="fade-up" class="etiqueta">minutos</div>
+        </div>
+        <div class="bloque">
+            <div data-aos="fade-up" id="segundos" class="numero"></div>
+            <div data-aos="fade-up" class="etiqueta">segundos</div>
+        </div>
+    </div>
+
+    <div class="datos-ubicacion">
+        <div>
+            <img data-aos="fade-down" src="./img-editable/icono1.png" alt="">
+        </div>
+        <div class="datos">
+            <div>
+                <h3 data-aos="fade-up">Cuándo y dónde</h3>
+                
+                <p data-aos="fade-up">Sábado 27 de marzo de 2027<br>15:00 hs - Thalatta Estate<br>17301 Old Cutler Rd, Palmetto Bay, FL 33157</p>
+             <a data-aos="fade-up" class="boton" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Thalatta+Estate+17301+Old+Cutler+Rd+Palmetto+Bay+FL+33157">CÓMO LLEGAR</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- SIN DATO NUEVO: fotos -->
+    <div class="novios">
+        <img src="./img-editable/fotos1.png" alt="">
+        <div class="icono2">
+            <img data-aos="fade-down" src="./img-editable/icono2.png" alt="">
+        </div>
+        <div class="icono3">
+            <img data-aos="fade-up" src="./img-editable/icono3.png" alt="">
+        </div>
+    </div>
+
+    <div class="timeline">
+        <p class="timeline-title">¿Cómo va a ser el gran día?</p>
+        <p class="timing-text" data-aos="fade-up">Para que sepan qué se viene y no se pierdan ni un minuto de la celebración:</p>
+        <div class="iconos">
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/tulugar.png" alt="icono">
+                <p data-aos="fade-up">15:00 Hs</p>
+                <P data-aos="fade-up" class="timing-text">Recepción de invitados</P>
+                <h3 data-aos="fade-up">¡Que empiece la aventura! ¡Vayan llegando, que los estamos esperando!</h3>
+            </div>
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/anillos.png" alt="icono">
+                <p data-aos="fade-up">15:30 Hs</p>
+                <P data-aos="fade-up" class="timing-text">Ceremonia</P>
+                <h3 data-aos="fade-up">¡Sí, quiero! Preparen los pañuelos, las cámaras y las mejores sonrisas (¡las lágrimas de emoción también están permitidas!).</h3>
+            </div>
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/fiesta.png" alt="icono">
+                <p data-aos="fade-up">16:00 Hs</p>
+                <P data-aos="fade-up" class="timing-text">Fiesta</P>
+                <h3 data-aos="fade-up">¡Ahora sí, que empiece la fiesta! Brindis, música, buena compañía y una pista de baile que esperamos ver llena.</h3>
+            </div>
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/vueltaacasa.png" alt="icono">
+                <p data-aos="fade-up">23:00 Hs</p>
+                <P data-aos="fade-up" class="timing-text">Fin del evento</P>
+                <h3 data-aos="fade-up">¡Colorín, colorado! Se terminó lo que se daba. ¡Gracias por ser parte de este día!</h3>
+            </div>
+        </div>
+   </div>
+
+    <div id="section2" class="accordion">
+        <h3 data-aos="fade-up">Antes de que nos consultes...</h3>
+
+        <div data-aos="fade-up" class="accordion-item">
+            <button class="accordion-header">¿QUÉ LES REGALO?</button>
+            <div class="accordion-content">
+                <p>El mejor regalo es, sin duda, que nos acompañes y compartas con nosotros este día tan especial. Pero si además querés hacernos un mimo y ayudarnos a seguir sumando aventuras juntos, ¡te dejamos algunas opciones!</p>
+                <div class="gift-block">
+
+                    <p><b>USA</b></p>
+                    <a target="_blank" class="boton2" href="https://theknot.com/guilleanddiego">THE KNOT REGISTRY</a>
+                    <br><br>
+                    <div class="gift-box">
+                        <div class="boton2" data-copy="786-853-4405">COPIAR ZELLE</div>
+                    </div>
+                    <p>Zelle: 786-853-4405 (Maria Brum)</p>
+
+                    <p><b>UY</b></p>
+                    <p>ITAÚ - Titular: Diego Rodriguez Villamil</p>
+                    <div class="gift-box">
+                        <div class="boton2" data-copy="3108621">COPIAR CUENTA USD</div>
+                    </div>
+                    <br>
+                    <div class="gift-box">
+                        <div class="boton2" data-copy="3108630">COPIAR CUENTA PESOS</div>
+                    </div>
+                    <br>
+
+                    <!-- PENDIENTE: datos de Santander (los novios todavía no los mandaron) -->
+                    <p>Santander</p>
+                    <div class="gift-box">
+                        <div class="boton2" data-copy="ESTOESUNEJEMPLO">COPIAR CUENTA SANTANDER</div>
+                    </div>
+                    <br>
+
+                    <p>¡Gracias por ser parte de nuestra historia y de esta nueva aventura que estamos por empezar!</p>
+                </div>
+            </div>
+        </div>
+
+        <div data-aos="fade-up" class="accordion-item">
+            <button class="accordion-header">¿PUEDO LLEVAR A LOS PEQUES?</button>
+            <div class="accordion-content">
+                <p>¡Los amamos! Pero esta vez, los peques se quedan en casa y los grandes tienen la noche libre. Estamos preparando una fiesta pensada exclusivamente para adultos: queremos que disfruten, brinden, bailen hasta que duelan los pies y se olviden por unas horas de la rutina.</p>
+                <p>Así que ya saben: ¡activen el operativo niñera, preparen sus mejores looks y vengan con toda la energía! Prometemos que no va a faltar música, brindis ni motivos para quedarse en la pista. ¡Gracias por entender y acompañarnos!</p>
+            </div>
+        </div>
+
+        <div data-aos="fade-up" class="accordion-item">
+            <button class="accordion-header">¿DÓNDE ESTACIONO?</button>
+            <div class="accordion-content">
+                <p>El lugar cuenta con servicio de valet y espacio de sobra para dejar el auto. Pero si la idea es disfrutar de unos traguitos y bailar hasta que no den más los pies, nuestro consejo es simple: ¡venite en Uber/Lyft y despreocupate de todo! 🚗</p>
+            </div>
+        </div>
+
+        <div data-aos="fade-up" class="accordion-item">
+            <button class="accordion-header">¿CÓMO ME VISTO?</button>
+            <div class="accordion-content">
+                <img src="./img-editable/dresscode.png" alt="">
+                <p>La consigna es simple: ¡elegantes, con onda y listos para la fiesta! Queremos que todos estén divinos, pero sin necesidad de venir vestidos a los Oscars.</p>
+                <p><b>Para ellas:</b> vestido formal largo o midi, pero sin llegar al look de gala. ¡Elegante y canchero! Como la fiesta es al aire libre, recomendamos elegir zapatos que se lleven bien con el césped y el ladrillo (los tacos aguja y el césped definitivamente no son mejores amigos). Un pequeño pedido: evitar el blanco, que ese color ya tiene dueña por ese día.</p>
+                <p><b>Para ellos:</b> pantalón de vestir, camisa y saco. Elegantes, pero sin corbata... ¡no hace falta sufrir tanto! Los zapatos, formales para completar el look. Un pequeño pedido: evitar el beige, que ese color ya tiene dueño por ese día.</p>
+                <p>En resumen: elegantes, cómodos y con mucha onda. ¡Queremos verlos brillar en la pista de baile! 🤍</p>
+            </div>
+        </div>
+
+        <div data-aos="fade-up" class="accordion-item">
+            <button class="accordion-header">¿TENÉS ALGUNA DUDA?</button>
+            <div class="accordion-content">
+                <p>¡No te quedes con las preguntas! Podés encontrar toda la información en nuestra página web.</p>
+                <br>
+                <a target="_blank" class="boton2" href="https://theknot.com/guilleanddiego">IR A LA WEB</a>
+                <br><br>
+            </div>
+        </div>
+
+        <div class="icono4">
+            <img data-aos="fade-down" src="./img-editable/icono4.png" alt="">
+        </div>
+        <div class="icono5">
+            <img data-aos="fade-up" src="./img-editable/icono5.png" alt="">
+        </div>
+    </div>
+
+    <div class="forms">
+
+<!-- SIN DATO NUEVO: el action apunta a la hoja de Google de la invitación anterior -->
+<form name="asistenciaform" method="POST" action="https://script.google.com/macros/s/AKfycbz7389lrjhZsoGVI1zpo7QQqufwXoo56Ewwf_06beUtiaB96aX8LOgU6iZKB5gPN91uQQ/exec" class="formulario">
+
+  <label data-aos="fade-up" class="formtitle">¡Sólo faltás vos! <br> ¿Venís a celebrar con nosotros?</label>
+<p data-aos="fade-up">¡Contamos con vos! Confirmá tu asistencia para que podamos preparar todo y que no falte nada.</p>
+
+  <select name="ASISTENCIA" required>
+    <option value="" disabled selected>¿Venís?</option>
+    <option value="Sí">¡Obvio, ahí estaré!</option>
+    <option value="No">¡Esta vez no voy a poder acompañarlos!</option>
+  </select>
+
+  <input type="text" name="NOMBRE" placeholder="Nombre" required />
+  <input type="text" name="APELLIDO" placeholder="Apellido" required />
+
+  <select name="DIETA" id="dieta" required>
+    <option value="" disabled selected>¿Alguna restricción alimentaria?</option>
+    <option value="Ninguna">Ninguna</option>
+    <option value="Celíaco">Celíaco</option>
+    <option value="Otro">Otra</option>
+  </select>
+
+  <input type="text" name="DIETA_OTRO" id="dieta-otro" placeholder="Contanos cuál" style="display:none;" />
+
+  <!-- SIN DATO NUEVO: canción y mensaje (no están en el formulario nuevo) -->
+  <textarea name="CANCION" placeholder="Recomendale una canción al DJ 🎶"></textarea>
+
+  <textarea name="MENSAJE" placeholder="Dejale un mensaje a los novios 🤍"></textarea>
+
+  <button type="submit" class="boton">ENVIAR</button>
+</form>
+<br>
+
+<p data-aos="fade-up">Recordá completar un formulario por persona. <br> Tenés tiempo hasta el 1 de febrero de 2027. <br>
+Un pequeño pedido: puntualidad, buena onda <br> y muchas ganas de celebrar. <br>¡El resto corre por nuestra cuenta!</p>    </div>
+
+    <!-- SIN DATO NUEVO: fotos -->
+    <div class="novios">
+        <img src="./img-editable/fotos2.png" alt="">
+        <div class="icono6">
+            <img data-aos="fade-up" src="./img-editable/icono6.png" alt="">
+        </div>
+    </div>
+
+    <div class="end">
+        <img data-aos="fade-up" src="./img-editable/manosanillos.png" alt="">
+        <!-- SIN DATO NUEVO: nombres de los novios -->
+        <h2 data-aos="fade-up">Guille &amp; Diego</h2>
+        <p data-aos="fade-down">¡Te esperamos!</p>
+    </div>
+
+    <footer>
+        <div class="contenido">
+            <div>
+                <img src="./img/logosiquiero.png" alt="icono si quiero">
+                <p>Hecho con &hearts; <br>
+                &#169; <b>Si,quiero!</b> - invitaciones inteligentes.
+                <br> Todos los derechos reservados.</p>
+            </div>
+            <div class="contenido-list">
+                <ul>
+                    <li><a target="_blank" href="https://www.instagram.com/siquiero.arg/"><i class="bi bi-instagram"></i></a></li>
+                    <li><a target="_blank" href="https://www.facebook.com/Invitaciones-web-112187784608681"><i class="bi bi-facebook"></i></a></li>
+                    <li><a target="_blank" href="mailto:siquiero.invitaciones@gmail.com"><i class="bi bi-envelope"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Verificar: el nombre de archivo abajo tiene "countdwon" — si el archivo real
+         se llama "countdown.js" el contador no va a cargar. -->
+    <script src="./countdwon.js"></script>
+    <script src="./reproductor.js"></script>
+    <script src="./form.js"></script>
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mediaelement/4.2.16/mediaelement-and-player.min.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            AOS.init();
+
+            // Reproduce el audio apenas la persona hace el primer scroll
+            var audio = document.getElementById('myAudio');
+            function playOnScroll() {
+                audio.play().catch(function (e) {
+                    console.warn('El navegador bloqueó la reproducción automática', e);
+                });
+                document.removeEventListener('scroll', playOnScroll);
+            }
+            document.addEventListener('scroll', playOnScroll);
+
+            // Acordeón de preguntas frecuentes (uno abierto a la vez)
+            var headers = document.querySelectorAll('.accordion-header');
+            headers.forEach(function (header) {
+                header.addEventListener('click', function () {
+                    var item = header.parentElement;
+                    var yaEstabaActivo = item.classList.contains('active');
+                    headers.forEach(function (otroHeader) {
+                        otroHeader.parentElement.classList.remove('active');
+                    });
+                    if (!yaEstabaActivo) item.classList.add('active');
+                });
+            });
+
+            // Copiar datos bancarios al portapapeles
+            document.querySelectorAll('[data-copy]').forEach(function (el) {
+                el.addEventListener('click', function () {
+                    copiarAlPortapapeles(el.getAttribute('data-copy'));
+                });
+            });
+        });
+
+        function copiarAlPortapapeles(texto) {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(texto)
+                    .then(function () { alert('Copiaste "' + texto + '" a tu portapapeles'); })
+                    .catch(function () { copiarAlPortapapeleFallback(texto); });
+            } else {
+                copiarAlPortapapeleFallback(texto);
+            }
+        }
+
+        function copiarAlPortapapeleFallback(texto) {
+            var tempInput = document.createElement('input');
+            document.body.appendChild(tempInput);
+            tempInput.value = texto;
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            alert('Copiaste "' + texto + '" a tu portapapeles');
+        }
+    </script>
+
+</body>
+</html>
