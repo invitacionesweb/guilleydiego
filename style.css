@@ -676,9 +676,10 @@ nav {
 .forms p {
     font-size: 1.2rem;
     padding: 10px 0 20px 0;
-    margin: 0;
+    max-width: 350px;
+    margin: auto;
     font-family: var(--font-terciaria);
-    color: var(--color-principal);
+    color: var(--color-3);
 }
 .information-bloque .botones {
     width: 140px;
